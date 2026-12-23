@@ -185,7 +185,7 @@ dialog::backdrop{background:rgba(11,42,120,.72)}
 <div><label class="l" for="f-land">Country (optional)</label><input id="f-land" name="country" autocomplete="country-name"></div>
 <div class="f"><label class="l" for="f-int">I am interested in</label><select id="f-int" name="interest"></select></div>
 <fieldset class="f"><legend>Contact me by</legend><div class="op"><label class="ck"><input type="radio" id="by-1" name="by" value="Email" checked>Email</label><label class="ck"><input type="radio" id="by-2" name="by" value="Phone call">Phone call</label><label class="ck"><input type="radio" id="by-3" name="by" value="WhatsApp">WhatsApp</label></div></fieldset>
-<div class="f"><label class="l" for="f-msg">Message (optional)</label><textarea id="f-msg" name="msg" rows="3"></textarea></div>
+<div class="f"><label class="l" for="f-msg">Message (optional)</label><textarea id="f-msg" name="msg" rows="2"></textarea></div>
 <label class="ck f"><input type="checkbox" id="f-up" name="up">Send me progress updates about the programme</label>
 <div class="f"><button class="btn">Review my details</button></div></form>
 <div id="done" hidden tabindex="-1"><h3 id="doneh">Your details are ready to send</h3><p style="margin-top:8px" id="donep">Choose how to send them to the secretariat. Nothing is sent until you do.</p><pre id="sumtxt"></pre>
@@ -194,7 +194,22 @@ dialog::backdrop{background:rgba(11,42,120,.72)}
 <dialog id="light" aria-label="Photo"><img alt=""><button class="btn w" style="width:100%">Close photo</button></dialog>
 
 
-<style>#box{border-radius:20px}@media(max-width:760px){#box{border-radius:0}}</style>
+<style>
+/* Compact sizes: the welcome fits one screen, and the sponsor details fit without scrolling */
+h2{font-size:clamp(28px,2.9vw,42px)}h3{font-size:clamp(20px,1.5vw,23px)}body{font-size:17px}
+.wrap{padding-block:clamp(54px,5.6vw,88px)}.split h2{font-size:clamp(27px,2.7vw,38px)}
+.hero{padding-top:clamp(20px,3.2vh,34px)}.hero .cr{width:26px;height:40px;margin-bottom:10px}.hero h1{font-size:clamp(33px,3.9vw,56px)}.hero p{font-size:clamp(16px,1.2vw,18px);margin:8px auto 16px}.hero .btn{min-height:46px;padding:0 24px}
+.altar{width:auto;max-width:100%;height:clamp(300px,calc(100svh - 392px),600px);margin-top:clamp(18px,2.6vh,28px);border-width:5px;box-shadow:0 0 60px rgba(214,231,255,.6)}
+.word blockquote{font-size:clamp(26px,3vw,44px)}.say{font-size:clamp(20px,1.6vw,25px)}
+.pane{width:140px}.kid{gap:8px}.kid h3{font-size:25px;margin-top:6px}.kid p{font-size:16px;line-height:1.55}.kid .btn,.pr .btn{min-height:46px}
+.kids .g,.pr,.steps{margin-top:clamp(28px,3vw,44px)}#tiers{margin-top:28px;max-width:1000px}.tiers .sum{max-width:1000px;margin-top:20px;padding:14px 22px}
+.tier{padding-block:13px;gap:clamp(12px,2vw,32px)}.tier .n{font-size:clamp(20px,1.7vw,25px)}.tier .p{font-size:clamp(22px,1.9vw,28px)}.tier .t{font-size:15.5px}.tier small,.tier .n small,.tier .p small{font-size:14px;margin-top:3px}.mini{font-size:clamp(18px,1.4vw,21px);margin-top:20px}.sum .d{font-size:21px}
+#box{width:min(680px,100vw);border-radius:18px}.bx{display:block}.side{display:block;padding:18px 64px 18px 26px}.side h2{font-size:26px}.side .pick{font-size:17px;margin-top:4px}.side .nopay{font-size:15px;margin-top:4px}.x{color:#fff}
+.fm{padding:18px 26px 22px}.fm form{gap:12px 18px;padding-top:0}.fm label.l,.fm legend{margin-bottom:4px}.fm input:not([type=radio],[type=checkbox]),.fm textarea,.fm select{min-height:44px;padding:9px 11px}.op{gap:0 20px}.fm .btn{min-height:48px}#done pre{margin:12px 0;padding:14px}
+.news .big h3{font-size:clamp(24px,2.3vw,33px)}.dl .d{font-size:clamp(20px,1.7vw,25px)}.dl a{padding-block:15px}.faq summary{font-size:clamp(19px,1.5vw,22px);padding-block:15px}
+@media(min-width:481px){.fm form>.ck.f{grid-column:auto;line-height:1.35}.fm form>.f:last-child{grid-column:auto;justify-self:end}}.side .nopay{line-height:1.35;font-size:14.5px}
+@media(max-width:760px){#box{border-radius:0}.altar{width:100%;height:auto;aspect-ratio:1/1}.hero .btn{min-height:48px}.pane{width:150px}.side{padding:16px 60px 16px 18px}.fm{padding:16px 18px 24px}}
+</style>
 <script>
 {
 /* ---------- Settings ---------- */
