@@ -209,6 +209,14 @@ h2{font-size:clamp(28px,2.9vw,42px)}h3{font-size:clamp(20px,1.5vw,23px)}body{fon
 .news .big h3{font-size:clamp(24px,2.3vw,33px)}.dl .d{font-size:clamp(20px,1.7vw,25px)}.dl a{padding-block:15px}.faq summary{font-size:clamp(19px,1.5vw,22px);padding-block:15px}
 @media(min-width:481px){.fm form>.ck.f{grid-column:auto;line-height:1.35}.fm form>.f:last-child{grid-column:auto;justify-self:end}}.side .nopay{line-height:1.35;font-size:14.5px}
 @media(max-width:760px){#box{border-radius:0}.altar{width:100%;height:auto;aspect-ratio:1/1}.hero .btn{min-height:48px}.pane{width:150px}.side{padding:16px 60px 16px 18px}.fm{padding:16px 18px 24px}}
+/* Welcome photo fills the first screen */
+.hero{position:relative;height:calc(100svh - 85px);min-height:560px;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(22px,4vh,40px)!important}
+.hero>.cr{display:none}.hero>*:not(.altar){position:relative;z-index:2}.hero .altar{position:absolute!important;inset:0;width:100%;height:100%;margin:0;border:0;border-radius:0;box-shadow:none;aspect-ratio:auto}
+.altar img{object-position:50% 62%}.altar:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b2a78 0,rgba(13,48,134,.93) 20%,rgba(18,62,165,.55) 33%,rgba(27,86,204,0) 50%)}
+.hero h1{font-size:clamp(32px,3.7vw,54px)}.hero h1 span{margin-top:.2em}.hero p{margin:4px auto 14px}
+@media(max-width:760px){.altar img{object-position:50% 0;height:74%}.altar{background:#0b2a78}.altar:after{background:linear-gradient(0deg,#0b2a78 28%,rgba(18,62,165,.75) 40%,rgba(27,86,204,0) 56%)}}
+@media(max-width:400px){.hero .btn{padding:0 17px;font-size:16px}.hero .acts{gap:8px;flex-wrap:nowrap}.hero p{font-size:15.5px}}
+@media(max-height:620px) and (min-width:761px){.hero{min-height:480px}}
 </style>
 <script>
 {
